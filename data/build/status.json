@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-23",
+  "checked_at": "2026-11-30",
   "sources": {
     "wikidata": {
       "ok": true,
-      "at": "2026-11-23"
+      "at": "2026-11-30"
     },
     "frwiki": {
       "ok": true,
-      "at": "2026-11-23",
+      "at": "2026-11-30",
       "discovery_pages": [
         {
           "phase": 1,
@@ -18,7 +18,7 @@
         {
           "phase": 2,
           "title": "Phase 2 de l'univers cinématographique Marvel",
-          "revid": 241551926
+          "revid": 241730678
         },
         {
           "phase": 3,
@@ -33,7 +33,7 @@
         {
           "phase": 5,
           "title": "Phase 5 de l'univers cinématographique Marvel",
-          "revid": 241552239
+          "revid": 241770300
         },
         {
           "phase": 6,
@@ -78,6 +78,16 @@
       "id": "Q141755993",
       "kind": "film",
       "label": "Avengers Endgame: Encore",
+      "signals": [
+        "wikidata"
+      ],
+      "frwiki_rows": [],
+      "reason": "une seule source (wikidata)"
+    },
+    {
+      "id": "Q142341384",
+      "kind": "film",
+      "label": "Spider-Man: Brand New Brand New Day",
       "signals": [
         "wikidata"
       ],
