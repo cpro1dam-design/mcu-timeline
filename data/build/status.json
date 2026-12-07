@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-30",
+  "checked_at": "2026-12-07",
   "sources": {
     "wikidata": {
       "ok": true,
-      "at": "2026-11-30"
+      "at": "2026-12-07"
     },
     "frwiki": {
       "ok": true,
-      "at": "2026-11-30",
+      "at": "2026-12-07",
       "discovery_pages": [
         {
           "phase": 1,
@@ -38,7 +38,7 @@
         {
           "phase": 6,
           "title": "Phase 6 de l'univers cinématographique Marvel",
-          "revid": 241302457
+          "revid": 241935630
         }
       ]
     },
@@ -87,7 +87,7 @@
     {
       "id": "Q142341384",
       "kind": "film",
-      "label": "Spider-Man: Brand New Brand New Day",
+      "label": "Spider-Man: (Brand New) Brand New Day",
       "signals": [
         "wikidata"
       ],
