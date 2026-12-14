@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-07",
+  "checked_at": "2026-12-14",
   "sources": {
     "wikidata": {
       "ok": true,
-      "at": "2026-12-07"
+      "at": "2026-12-14"
     },
     "frwiki": {
       "ok": true,
-      "at": "2026-12-07",
+      "at": "2026-12-14",
       "discovery_pages": [
         {
           "phase": 1,
