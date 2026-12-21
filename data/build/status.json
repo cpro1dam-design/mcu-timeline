@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-14",
+  "checked_at": "2026-12-21",
   "sources": {
     "wikidata": {
       "ok": true,
-      "at": "2026-12-14"
+      "at": "2026-12-21"
     },
     "frwiki": {
       "ok": true,
-      "at": "2026-12-14",
+      "at": "2026-12-21",
       "discovery_pages": [
         {
           "phase": 1,
@@ -38,7 +38,7 @@
         {
           "phase": 6,
           "title": "Phase 6 de l'univers cinématographique Marvel",
-          "revid": 241935630
+          "revid": 242356999
         }
       ]
     },
