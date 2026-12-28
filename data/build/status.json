@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-21",
+  "checked_at": "2026-12-28",
   "sources": {
     "wikidata": {
       "ok": true,
-      "at": "2026-12-21"
+      "at": "2026-12-28"
     },
     "frwiki": {
       "ok": true,
-      "at": "2026-12-21",
+      "at": "2026-12-28",
       "discovery_pages": [
         {
           "phase": 1,
           "title": "Phase 1 de l'univers cinématographique Marvel",
-          "revid": 235234262
+          "revid": 242587181
         },
         {
           "phase": 2,
@@ -28,17 +28,17 @@
         {
           "phase": 4,
           "title": "Phase 4 de l'univers cinématographique Marvel",
-          "revid": 241552182
+          "revid": 242610239
         },
         {
           "phase": 5,
           "title": "Phase 5 de l'univers cinématographique Marvel",
-          "revid": 241770300
+          "revid": 242664496
         },
         {
           "phase": 6,
           "title": "Phase 6 de l'univers cinématographique Marvel",
-          "revid": 242356999
+          "revid": 242646916
         }
       ]
     },
